@@ -1,4 +1,4 @@
-## Hi there 👋
+[![Elite 1337 rank](https://www.elite-1337.app/api/card/272772.svg?t=hiuy7lBpOt2YBfc6vhW22cGSLA87vNmmyeylNYtsWkY&accent=peach&font=courier)](https://www.elite-1337.app)
 
 <!--
 **A-Ourchid/A-Ourchid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
